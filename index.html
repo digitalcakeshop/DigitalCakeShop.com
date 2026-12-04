@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>디지털케이크샵 · Digital Cakeshop</title>
+<link rel="artifact-thumbnail" href="uploads/og.png">
+<link rel="icon" href="uploads/icon.png">
+<meta name="description" content="사랑이 조금 위험해지는 로맨틱 코미디 비주얼 노벨을 만드는 인디 팀, 디지털케이크샵">
+<meta property="og:title" content="디지털케이크샵 · Digital Cakeshop">
+<meta property="og:description" content="달콤하고 조금 위험한 연애 비주얼 노벨">
+<meta property="og:image" content="uploads/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="fontLink" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&family=Jua&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="wrap top">
+<a class="logo" href="#"><img id="logo" src="uploads/logo-side.png" alt="Digital Cakeshop"></a>
+<div class="side">
+<div class="lang"><button id="langBtn" aria-expanded="false" aria-haspopup="true" data-ui-label="lang">한국어 ▾</button>
+<ul id="langMenu" class="box" hidden></ul></div>
+<nav class="tabs" aria-label="Menu">
+<a href="#games" style="background:var(--pink)" data-ui="nav_games">게임</a>
+<a href="#presskit" style="background:var(--blue)" data-ui="nav_press">프레스킷</a>
+<a href="#team" style="background:var(--lil)" data-ui="nav_team">팀 소개</a>
+<a href="#log" style="background:#FFEFB0" data-ui="nav_log">로그</a>
+</nav>
+</div>
+</header>
+
+<p id="loadError" class="wrap" hidden style="padding-block:40px">내용을 불러오지 못했어요. 잠시 후 새로고침해 주세요.</p>
+
+<div id="home">
+<section class="wrap hero" id="hero">
+<div class="stage box">
+<div class="track" id="track" tabindex="0"></div>
+<button class="nav" id="prev" style="left:12px" data-ui-label="prev">‹</button>
+<button class="nav" id="next" style="right:12px" data-ui-label="next">›</button>
+</div>
+<div class="dots" id="dots"></div>
+</section>
+
+<section class="wrap games" id="games">
+<div class="ph gr"><div class="fr"><div class="in"><svg width="30" height="23" viewBox="0 0 9 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#2A2540" d="M2 0h5v1h1v1h1v4H8v1H6V6H3v1H1V6H0V2h1V1h1z"/><path fill="#fff" d="M2 2h1v1h1v1H3v1H2V4H1V3h1z"/><path fill="#F84878" d="M6 2h1v1H6z"/><path fill="#5BC8E8" d="M7 3h1v1H7z"/></svg><h2 data-ui="nav_games">게임</h2></div></div></div>
+<div class="grid" id="gameGrid"></div>
+</section>
+
+<section class="wrap team" id="team">
+<div class="ph li"><div class="fr"><div class="in"><img src="uploads/icon.png" alt="" width="32" height="32" style="image-rendering:pixelated"><h2 data-ui="h_team">팀 소개</h2></div></div></div>
+<div class="box" id="teamBox"></div>
+</section>
+
+<section class="wrap lower" id="log">
+<div class="col logs">
+<div class="ph ye"><div class="fr"><div class="in"><svg width="22" height="28" viewBox="0 0 7 9" shape-rendering="crispEdges" aria-hidden="true"><path fill="#2A2540" d="M0 0h6v1h1v8H0z"/><path fill="#fff" d="M1 1h4v1h1v6H1z"/><path fill="#2A2540" d="M2 2h2v1H2zM2 4h3v1H2zM2 6h2v1H2z"/></svg><h2>LOG</h2></div></div></div>
+<div class="box"><div id="logList"></div></div>
+</div>
+<div class="col follow">
+<div class="ph bl"><div class="fr"><div class="in"><svg width="28" height="28" viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#2A2540" d="M1 0h2v1h1V0h2v1h1v3H6v1H5v1H4v1H3V6H2V5H1V4H0V1h1z"/><path fill="#F84878" d="M1 1h2v1h1V1h2v3H5v1H4v1H3V5H2V4H1z"/><path fill="#fff" d="M2 2h1v1H2z"/></svg><h2>FOLLOW</h2></div></div></div>
+<div class="box" id="follow"></div>
+</div>
+</section>
+</div>
+
+<main id="gameView" class="wrap gv" hidden></main>
+<main id="pageView" class="wrap gv" hidden></main>
+
+<footer>
+<div class="wrap">
+<div class="col"><img id="footLogo" src="uploads/logo-side.png" alt="Digital Cakeshop"><span id="footTag"></span></div>
+<div class="col"><span data-ui="biz">비즈니스 · 프레스 문의</span><a id="footMail" href="#"></a></div>
+<div class="col"><span>© Digital Cakeshop</span><span>한국어 · English · 日本語 · 简体中文 · 繁體中文</span></div>
+</div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+<div class="sheet box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+<div class="hd"><h3 id="mTitle"></h3><button class="x" id="mClose" data-ui-label="close">×</button></div>
+<p id="mHint"></p>
+<div id="mLinks" style="display:grid;gap:10px"></div>
+</div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

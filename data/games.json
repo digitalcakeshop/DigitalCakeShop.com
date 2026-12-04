@@ -1,0 +1,345 @@
+{
+  "items": [
+    {
+      "show": true,
+      "key": "area-no-love",
+      "title": {
+        "ko": "절대사랑금지구역"
+      },
+      "subtitle": {
+        "ko": "AREA [NO LOVE] · 로맨틱 코미디 비주얼 노벨"
+      },
+      "status": "dev",
+      "status_text": {
+        "ko": "개발중"
+      },
+      "color": "blue",
+      "card_line": {
+        "ko": "사랑하면 폭발하는 학교의 로맨틱 코미디"
+      },
+      "steam": "https://store.steampowered.com/app/5239410/",
+      "stove": "",
+      "funding": "",
+      "summary": {
+        "ko": "서로 사랑하는 두 사람이 가까워지면 폭발하는 ‘폭발성 연애 세포’가 나타난 한국. 사태가 시작된 한사랑고등학교는 연애 금지 구역으로 봉쇄된다.\n\n조용한 학교생활만 바라던 주인공은 세 명의 히로인과 얽히게 되고, 호감도가 너무 낮아도, 너무 높아도 위험한 아슬아슬한 학교생활이 시작된다."
+      },
+      "features": {
+        "ko": [
+          "선택에 따라 오르내리는 히로인별 호감도",
+          "호감도가 너무 높으면 폭발, 게임 오버",
+          "풍기위원장 · 천재 연구원 · 자유로운 반항아, 히로인마다 다른 호감도 규칙",
+          "멀티 엔딩",
+          "한국어 풀보이스"
+        ]
+      },
+      "media": [
+        {
+          "type": "youtube",
+          "youtube": "",
+          "video": "",
+          "image": "",
+          "label": {
+            "ko": "PV 1"
+          }
+        },
+        {
+          "type": "youtube",
+          "youtube": "",
+          "video": "",
+          "image": "",
+          "label": {
+            "ko": "PV 2"
+          }
+        },
+        {
+          "type": "image",
+          "youtube": "",
+          "video": "",
+          "image": "uploads/nolove-shot1.jpg",
+          "label": {
+            "ko": "스크린샷 1"
+          }
+        },
+        {
+          "type": "image",
+          "youtube": "",
+          "video": "",
+          "image": "uploads/nolove-shot2.jpg",
+          "label": {
+            "ko": "스크린샷 2"
+          }
+        },
+        {
+          "type": "image",
+          "youtube": "",
+          "video": "",
+          "image": "uploads/nolove-shot3.jpg",
+          "label": {
+            "ko": "스크린샷 3"
+          }
+        }
+      ],
+      "story": [
+        {
+          "image": "uploads/nolove-shot1.jpg",
+          "title": {
+            "ko": "사랑하면, 폭발한다?!"
+          },
+          "text": {
+            "ko": "어느 날 나타난 ‘폭발성 연애 세포’. 서로 사랑하는 두 사람이 가까워지는 순간, 펑! 이제 연애는 위험한 일이자 범죄가 되었다."
+          }
+        },
+        {
+          "image": "uploads/nolove-shot2.jpg",
+          "title": {
+            "ko": "연애 금지 구역, 한사랑고등학교"
+          },
+          "text": {
+            "ko": "사태가 처음 시작된 한사랑고등학교는 연애 금지 구역으로 봉쇄된다. 조용히 학교를 다니고 싶었던 주인공의 일상도 함께 무너진다."
+          }
+        },
+        {
+          "image": "uploads/nolove-shot3.jpg",
+          "title": {
+            "ko": "세 명의 히로인, 세 가지 호감도 규칙"
+          },
+          "text": {
+            "ko": "규칙을 중시하는 풍기위원장, 속을 알 수 없는 천재 연구원, 자유로운 반항아. 히로인마다 호감도가 움직이는 방식이 달라서, 너무 낮아도 너무 높아도 안 된다."
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "ko": "개발 · 퍼블리싱"
+          },
+          "value": {
+            "ko": "Digital Cakeshop"
+          }
+        },
+        {
+          "label": {
+            "ko": "출시"
+          },
+          "value": {
+            "ko": "2027년 2분기 예정"
+          }
+        },
+        {
+          "label": {
+            "ko": "플랫폼"
+          },
+          "value": {
+            "ko": "Windows (Steam)"
+          }
+        },
+        {
+          "label": {
+            "ko": "지원 언어"
+          },
+          "value": {
+            "ko": "한국어(풀보이스), English, 日本語, 简体中文, 繁體中文"
+          }
+        },
+        {
+          "label": {
+            "ko": "장르"
+          },
+          "value": {
+            "ko": "로맨틱 코미디 · 비주얼 노벨 · 연애 시뮬레이션"
+          }
+        }
+      ],
+      "press_short": {
+        "ko": "서로 사랑하면 폭발하는 세상, 연애 금지 구역이 된 학교에서 연애를 포기한 소년과 세 히로인이 얽히는 로맨틱 코미디 비주얼 노벨."
+      },
+      "press": {
+        "logo": "uploads/nolove-logo.png",
+        "keyart": "uploads/nolove-keyart.jpg",
+        "capsule": "uploads/nolove-capsule.jpg",
+        "banner": "uploads/nolove-hero.jpg",
+        "screenshots": [
+          "uploads/nolove-shot1.jpg",
+          "uploads/nolove-shot2.jpg",
+          "uploads/nolove-shot3.jpg"
+        ],
+        "zip_all": "",
+        "zip_screenshots": ""
+      }
+    },
+    {
+      "show": true,
+      "key": "heartache-you",
+      "title": {
+        "ko": "심장에 해로워"
+      },
+      "subtitle": {
+        "ko": "HEARTACHE YOU · 로맨틱 코미디 비주얼 노벨"
+      },
+      "status": "released",
+      "status_text": {
+        "ko": "판매중"
+      },
+      "color": "pink",
+      "card_line": {
+        "ko": "귀여우면 기절하는 주인공의 3일간의 고백 대작전"
+      },
+      "steam": "https://store.steampowered.com/app/3996610/",
+      "stove": "https://store.onstove.com/ko/games/101803",
+      "funding": "",
+      "summary": {
+        "ko": "귀여운 것만 보면 기절하는 희귀병 때문에 2년째 집에만 있던 주인공. 짝사랑하던 단짝 친구 홍온설이 졸업 후 이사를 간다고 한다.\n\n남은 시간은 단 3일. 치명적인 귀여움을 버티며 세상에서 가장 위험한 고백을 해낼 수 있을까?"
+      },
+      "features": {
+        "ko": [
+          "3일 구성, 게임 오버 시 그날 처음부터 다시",
+          "좋은 선택으로 호감도를 올리고 CG 해금",
+          "양자택일 · 시간제한 선택 · 클릭 액션",
+          "홍온설 포함 주요 캐릭터 한국어 풀보이스"
+        ]
+      },
+      "media": [
+        {
+          "type": "youtube",
+          "youtube": "",
+          "video": "",
+          "image": "",
+          "label": {
+            "ko": "PV 1"
+          }
+        },
+        {
+          "type": "youtube",
+          "youtube": "",
+          "video": "",
+          "image": "",
+          "label": {
+            "ko": "PV 2"
+          }
+        },
+        {
+          "type": "image",
+          "youtube": "",
+          "video": "",
+          "image": "uploads/heart-shot1.jpg",
+          "label": {
+            "ko": "스크린샷 1"
+          }
+        },
+        {
+          "type": "image",
+          "youtube": "",
+          "video": "",
+          "image": "uploads/heart-shot2.jpg",
+          "label": {
+            "ko": "스크린샷 2"
+          }
+        },
+        {
+          "type": "image",
+          "youtube": "",
+          "video": "",
+          "image": "uploads/heart-shot3.jpg",
+          "label": {
+            "ko": "스크린샷 3"
+          }
+        }
+      ],
+      "story": [
+        {
+          "image": "uploads/heart-shot1.jpg",
+          "title": {
+            "ko": "혹시… 귀여운 거 혐오 기절 증후군?!"
+          },
+          "text": {
+            "ko": "귀여운 것만 보면 기절하는 희귀병. 귀여운 것이 넘쳐나는 세상에서 살아남기란 쉽지 않다. 2년째 집에만 있던 주인공에게, 졸업을 앞두고 메시지 하나가 도착한다."
+          }
+        },
+        {
+          "image": "uploads/heart-shot2.jpg",
+          "title": {
+            "ko": "“졸업하면 나 이사 가. 그래도 인사 정도는 해줄 거지?”"
+          },
+          "text": {
+            "ko": "2년 동안 짝사랑해 온 단짝 홍온설. 졸업까지 남은 시간은 단 3일. 끝내 전하지 못한 마음을 이번에는 전할 수 있을까?"
+          }
+        },
+        {
+          "image": "uploads/heart-shot3.jpg",
+          "title": {
+            "ko": "치명적인 귀여움을 버텨라"
+          },
+          "text": {
+            "ko": "양자택일, 시간제한 선택, 클릭 액션으로 귀여움의 공격을 피하자. 좋은 선택을 할수록 호감도가 오르고 CG가 하나씩 열린다."
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "ko": "개발 · 퍼블리싱"
+          },
+          "value": {
+            "ko": "Digital Cakeshop"
+          }
+        },
+        {
+          "label": {
+            "ko": "출시"
+          },
+          "value": {
+            "ko": "2026년 2월 20일"
+          }
+        },
+        {
+          "label": {
+            "ko": "플랫폼"
+          },
+          "value": {
+            "ko": "Windows (Steam · 스토브)"
+          }
+        },
+        {
+          "label": {
+            "ko": "가격"
+          },
+          "value": {
+            "ko": "US $7.99 (Steam 미국 기준)"
+          }
+        },
+        {
+          "label": {
+            "ko": "지원 언어"
+          },
+          "value": {
+            "ko": "한국어(풀보이스), English, 日本語, 简体中文"
+          }
+        },
+        {
+          "label": {
+            "ko": "장르"
+          },
+          "value": {
+            "ko": "로맨틱 코미디 · 비주얼 노벨 · 연애 시뮬레이션"
+          }
+        }
+      ],
+      "press_short": {
+        "ko": "귀여운 걸 보면 기절하는 희귀병에 걸린 주인공이, 졸업까지 남은 3일 동안 치명적인 귀여움을 버티며 이사 가는 단짝에게 고백하는 로맨틱 코미디 비주얼 노벨."
+      },
+      "press": {
+        "logo": "uploads/heart-logo.png",
+        "keyart": "uploads/heart-keyart.jpg",
+        "capsule": "uploads/heart-capsule.jpg",
+        "banner": "uploads/heart-hero.jpg",
+        "screenshots": [
+          "uploads/heart-shot1.jpg",
+          "uploads/heart-shot2.jpg",
+          "uploads/heart-shot3.jpg"
+        ],
+        "zip_all": "",
+        "zip_screenshots": ""
+      }
+    }
+  ]
+}

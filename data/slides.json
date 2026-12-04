@@ -1,0 +1,73 @@
+{
+  "items": [
+    {
+      "show": true,
+      "start": "",
+      "end": "",
+      "badge": "funding",
+      "badge_text": {
+        "ko": "펀딩 진행중 · 기간 추후 공개"
+      },
+      "title": {
+        "ko": "절대사랑금지구역\n펀딩 개시!"
+      },
+      "text": {
+        "ko": "서로 사랑하면 폭발하는 세상. 봉쇄된 한사랑고에서, 연애를 포기한 소년과 세 명의 히로인이 얽힌다."
+      },
+      "image": "",
+      "game": "",
+      "button_label": {
+        "ko": "펀딩 페이지로 →"
+      },
+      "button_action": "link",
+      "button_url": "",
+      "show_game_link": false
+    },
+    {
+      "show": true,
+      "start": "",
+      "end": "",
+      "badge": "dev",
+      "badge_text": {
+        "ko": "개발중 · 2027년 2분기 출시 예정"
+      },
+      "title": {
+        "ko": "절대사랑금지구역"
+      },
+      "text": {
+        "ko": "서로 사랑하면 폭발하는 세상. 봉쇄된 한사랑고에서, 연애를 포기한 소년과 세 명의 히로인이 얽힌다."
+      },
+      "image": "uploads/nolove-keyart.jpg",
+      "game": "area-no-love",
+      "button_label": {
+        "ko": "위시리스트 / 찜하기"
+      },
+      "button_action": "wishlist",
+      "button_url": "",
+      "show_game_link": true
+    },
+    {
+      "show": true,
+      "start": "",
+      "end": "",
+      "badge": "released",
+      "badge_text": {
+        "ko": "판매중"
+      },
+      "title": {
+        "ko": "심장에 해로워"
+      },
+      "text": {
+        "ko": "귀여운 걸 보면 기절하는 희귀병. 졸업까지 3일, 이사 가는 단짝에게 고백할 수 있을까?"
+      },
+      "image": "uploads/heart-keyart.jpg",
+      "game": "heartache-you",
+      "button_label": {
+        "ko": "구매하기"
+      },
+      "button_action": "buy",
+      "button_url": "",
+      "show_game_link": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "logo": "uploads/logo-side.png",
+  "share_image": "uploads/og.png",
+  "email": "digitalcakeshop22@gmail.com",
+  "footer_tagline": {
+    "ko": "달콤하고 조금 위험한 연애 비주얼 노벨"
+  },
+  "sns": [
+    {
+      "name": "X",
+      "handle": "@digitalcakeshop",
+      "url": "https://x.com/digitalcakeshop"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@digital_cakeshop",
+      "url": "https://www.instagram.com/digital_cakeshop/"
+    },
+    {
+      "name": "Steam 개발사 페이지",
+      "handle": "",
+      "url": "https://store.steampowered.com/search/?developer=Digital%20Cakeshop"
+    }
+  ],
+  "team": {
+    "title": {
+      "ko": "디지털케이크샵은"
+    },
+    "text": {
+      "ko": "사랑이 조금 위험해지는 로맨틱 코미디 비주얼 노벨을 만드는 한국의 인디 팀입니다. 2026년 데뷔작 「심장에 해로워」를 출시했고, 지금은 「절대사랑금지구역」을 굽고 있어요."
+    },
+    "info": {
+      "ko": ""
+    },
+    "image": "uploads/team.png"
+  },
+  "fonts": {
+    "heading": "Gothic A1",
+    "body": "Gothic A1",
+    "cute": "Jua"
+  }
+}
