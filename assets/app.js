@@ -49,7 +49,9 @@
     lang: ['언어 선택', 'Language', '言語', '语言', '語言'],
     press_t: ['프레스 · 미디어 문의', 'Press & Media', 'プレス・メディア', '媒体合作', '媒體合作'],
     press_note: ['프레스킷(로고, 키아트, 스크린샷, 팩트 시트)은 요청하시면 메일로 보내드려요. 매체명과 사용 목적을 함께 적어주세요.', 'Press kits (logos, key art, screenshots and fact sheet) are sent on request. Please email us with your outlet name and intended use.', 'プレスキット(ロゴ・キーアート・スクリーンショット・ファクトシート)はご依頼に応じてメールでお送りします。媒体名とご利用目的をお書き添えください。', '如需媒体资料（标志、主视觉、截图、基本信息），请发邮件联系我们，并注明媒体名称与用途。', '如需媒體資料（標誌、主視覺、截圖、基本資訊），請來信聯絡，並註明媒體名稱與用途。'],
-    mail: ['메일 보내기', 'Send Email', 'メールを送る', '发送邮件', '寄送郵件']
+    mail: ['메일 보내기', 'Send Email', 'メールを送る', '发送邮件', '寄送郵件'],
+    store_t: ['스토어에서 만나요', 'Find it on stores', 'ストアでチェック', '在商店中查看', '在商店中查看'],
+    top: ['맨 위로', 'Back to top', 'トップへ', '回到顶部', '回到頂部']
   };
   const BADGE = { funding: '#F87898', dev: '#FFD23F', released: '#FADCE4', news: '#E2DDF5', event: '#C8E6BF' };
   const THEME = {
@@ -192,7 +194,8 @@
       <button class="nav" id="mPrev" style="left:10px" aria-label="${u('prev')}">‹</button><button class="nav" id="mNext" style="right:10px" aria-label="${u('next')}">›</button></div>
       <div class="thumbs" id="mThumbs">${media.map((m, i) => `<button data-m="${i}" class="${m.pv ? 'pv' : ''}" style="${m.pv ? '' : `background:${th.bg};color:${th.fg}`}" aria-label="${esc(m.label)}">${m.thumb || (m.pv ? '▶ ' : '') + esc(m.label)}</button>`).join('')}</div>` : ''}</div>
     <div class="about"><p class="pre">${esc(t(g.summary))}</p><ul>${tl(g.features).map(f => `<li>${esc(f)}</li>`).join('')}</ul></div></div>
-    ${(g.story || []).length ? `<div class="story">${ph('gr', ICON.star, u('intro'))}${g.story.map(b => `<div class="sblock">${b.image ? `<img src="${url(b.image)}" alt="${esc(t(b.title))}" loading="lazy">` : ''}${t(b.title) ? `<h4>${esc(t(b.title))}</h4>` : ''}${t(b.text) ? `<p class="pre">${esc(t(b.text))}</p>` : ''}</div>`).join('')}</div>` : ''}</section>
+    ${(g.story || []).length ? `<div class="story">${ph('gr', ICON.star, u('intro'))}${g.story.map(b => `<div class="sblock">${b.image ? `<img src="${url(b.image)}" alt="${esc(t(b.title))}" loading="lazy">` : ''}${t(b.title) ? `<h4>${esc(t(b.title))}</h4>` : ''}${t(b.text) ? `<p class="pre">${esc(t(b.text))}</p>` : ''}</div>`).join('')}</div>` : ''}
+    ${g.steam || g.stove || g.funding ? `<div class="box storebar"><b>${u(action)}</b><div class="row">${g.funding ? `<a class="btn solid" style="background:#C42456" href="${url(g.funding)}">${u('funding')} ↗</a>` : ''}${g.steam ? `<a class="btn solid" style="background:${th.ac}" href="${url(g.steam)}">Steam ↗</a>` : ''}${g.stove ? `<a class="btn solid" style="background:${th.ac}" href="${url(g.stove)}">STOVE (스토브) ↗</a>` : ''}</div></div>` : ''}</section>
     <section class="sec contact">${ph('li', ICON.box, u('press_t'))}
     <div class="box presscta"><p class="pre">${esc((S.press_note || {})[lang] || u('press_note'))}</p>
     ${S.email ? `<div class="row"><a class="btn solid" style="background:#2A2540" href="mailto:${esc(S.email)}">${u('mail')}</a><span class="mail">${esc(S.email)}</span></div>` : ''}</div>
@@ -260,6 +263,12 @@
   document.addEventListener('click', e => { if (!e.target.closest('.lang')) { lm.hidden = true; lb.setAttribute('aria-expanded', false); } });
 
   function renderAll() { renderChrome(); renderHome(); }
+
+  // ---------- 맨 위로 버튼 ----------
+  const topBtn = $('toTop');
+  const onScroll = () => { topBtn.classList.toggle('on', window.scrollY > 500); };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  topBtn.onclick = () => window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 
   // ---------- 시작 ----------
   const load = p => fetch(p, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(p); return r.json(); });
