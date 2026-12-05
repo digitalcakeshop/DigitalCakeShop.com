@@ -5,6 +5,7 @@
    LAYOUT: 헤더 탭 → 슬라이드 → 게임 → 팀 → LOG·FOLLOW → 푸터 */
 :root{color-scheme:light;--f-head:var(--f-body);--f-body:var(--f-body);--f-cute:Jua,var(--f-body);--bg:#FBF9F4;--grid:#E3EAF3;--ink:#2A2540;--sub:#5C566E;--pink:#FADCE4;--hot:#C42456;--blue:#D3E6F8;--deep:#1570BD;--yel:#FFD23F;--lil:#E2DDF5;--card:#fff}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/24px 24px,var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);overflow-x:clip}
 h1,h2,h3,h4{font-family:var(--f-head);font-weight:800;letter-spacing:-0.02em;margin:0;line-height:1.15;text-wrap:balance}
 a{color:var(--hot)}
@@ -178,3 +179,12 @@ footer a{color:#F8C3D2}
 #pageView>p{margin:0;color:var(--sub)}
 .lang li button[aria-current=true]{background:var(--bg)}
 body:not(.ready) #home{visibility:hidden}
+.presscta{padding:24px 28px;display:grid;gap:16px}
+.presscta p{margin:0;line-height:1.75}
+.presscta .mail{align-self:center;font-weight:700;overflow-wrap:anywhere}
+.contact{margin-top:72px;padding-top:56px;border-top:2px dashed #A9A3B8}
+.storebar{margin-top:8px;padding:22px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.storebar b{font:800 20px var(--f-head)}
+.totop{position:fixed;right:max(16px,2vw);bottom:max(16px,2vw);z-index:8;width:52px;height:52px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:14px;background:#FBE7A1;color:var(--ink);box-shadow:4px 4px 0 rgba(42,37,64,.2);cursor:pointer;opacity:0;visibility:hidden;translate:0 12px;transition:opacity .2s,translate .2s,visibility .2s}
+.totop.on{opacity:1;visibility:visible;translate:0 0}
+.totop:hover{background:#FFD23F}

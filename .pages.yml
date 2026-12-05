@@ -257,55 +257,16 @@ content:
                 label: 글
                 type: text
                 localized: true
-          - name: facts
-            label: 팩트 시트
-            description: 개발사, 출시, 플랫폼, 가격, 언어, 장르 등. 스토어와 문의 메일은 자동으로 붙어요.
-            type: object
-            list: true
-            fields:
-              - name: label
-                label: 항목
-                type: string
-                localized: true
-              - name: value
-                label: 내용
-                type: string
-                localized: true
-          - name: press_short
-            label: 프레스킷 짧은 설명 (인용용)
-            description: 100자 이내 권장
-            type: text
-            localized: true
-          - name: press
-            label: 프레스킷 자료
+          - name: images
+            label: 게임 이미지
             type: object
             fields:
-              - name: logo
-                label: 로고 · 밝은 배경용 (투명 PNG, 가로 1200px 이상)
-                type: image
-              - name: logo_dark
-                label: 로고 · 어두운 배경용 (비워두면 위 로고를 써요)
-                type: image
-              - name: keyart
-                label: 키아트 (1920×1080, 로고 없는 버전)
-                type: image
               - name: capsule
-                label: 캡슐 (616×353 · 홈 게임 카드에도 쓰여요)
+                label: 캡슐 (616×353 · 홈 게임 카드)
                 type: image
               - name: banner
-                label: 라이브러리 배너 (3840×1240 · 게임 페이지 맨 위에도 쓰여요)
+                label: 상단 배너 (3840×1240 · 게임 페이지 맨 위)
                 type: image
-              - name: screenshots
-                label: 스크린샷 (1920×1080)
-                type: image
-                list: true
-              - name: zip_all
-                label: 전체 자료 ZIP
-                description: 비워두면 버튼이 숨겨져요.
-                type: file
-              - name: zip_screenshots
-                label: 스크린샷 ZIP
-                type: file
 
   # ───────────── LOG ─────────────
   - name: logs
@@ -385,6 +346,11 @@ content:
       - name: email
         label: 프레스 · 비즈니스 문의 메일
         type: string
+      - name: press_note
+        label: 프레스 · 미디어 문의 안내 글
+        description: 게임 페이지 맨 아래에 나와요. 비워두면 기본 안내 문구(5개 언어)가 나와요.
+        type: text
+        localized: true
       - name: footer_tagline
         label: 푸터 한 줄 소개
         type: string

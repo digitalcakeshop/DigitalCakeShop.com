@@ -46,7 +46,12 @@
     media: ['PV · 스크린샷', 'Videos & Screenshots', 'PV・スクリーンショット', '视频与截图', '影片與截圖'],
     prev: ['이전', 'Previous', '前へ', '上一个', '上一個'],
     next: ['다음', 'Next', '次へ', '下一个', '下一個'],
-    lang: ['언어 선택', 'Language', '言語', '语言', '語言']
+    lang: ['언어 선택', 'Language', '言語', '语言', '語言'],
+    press_t: ['프레스 · 미디어 문의', 'Press & Media', 'プレス・メディア', '媒体合作', '媒體合作'],
+    press_note: ['프레스킷(로고, 키아트, 스크린샷, 팩트 시트)은 요청하시면 메일로 보내드려요. 매체명과 사용 목적을 함께 적어주세요.', 'Press kits (logos, key art, screenshots and fact sheet) are sent on request. Please email us with your outlet name and intended use.', 'プレスキット(ロゴ・キーアート・スクリーンショット・ファクトシート)はご依頼に応じてメールでお送りします。媒体名とご利用目的をお書き添えください。', '如需媒体资料（标志、主视觉、截图、基本信息），请发邮件联系我们，并注明媒体名称与用途。', '如需媒體資料（標誌、主視覺、截圖、基本資訊），請來信聯絡，並註明媒體名稱與用途。'],
+    mail: ['메일 보내기', 'Send Email', 'メールを送る', '发送邮件', '寄送郵件'],
+    store_t: ['스토어에서 만나요', 'Find it on stores', 'ストアでチェック', '在商店中查看', '在商店中查看'],
+    top: ['맨 위로', 'Back to top', 'トップへ', '回到顶部', '回到頂部']
   };
   const BADGE = { funding: '#F87898', dev: '#FFD23F', released: '#FADCE4', news: '#E2DDF5', event: '#C8E6BF' };
   const THEME = {
@@ -76,6 +81,7 @@
   let S = {}, SLIDES = [], GAMES = [], LOGS = [];
   const game = key => GAMES.find(g => g.key === key);
   const theme = g => THEME[(g && g.color) || 'blue'] || THEME.blue;
+  const imgs = g => (g && (g.images || g.press)) || {};
 
   const ICON = {
     pad: '<svg width="30" height="23" viewBox="0 0 9 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#2A2540" d="M2 0h5v1h1v1h1v4H8v1H6V6H3v1H1V6H0V2h1V1h1z"/><path fill="#fff" d="M2 2h1v1h1v1H3v1H2V4H1V3h1z"/><path fill="#F84878" d="M6 2h1v1H6z"/><path fill="#5BC8E8" d="M7 3h1v1H7z"/></svg>',
@@ -138,7 +144,7 @@
 
     $('gameGrid').innerHTML = GAMES.filter(g => g.show !== false).map(g => {
       const th = theme(g);
-      return `<a class="card box" href="#game-${esc(g.key)}"><span class="cap" style="background:${th.bg};color:${th.fg}">${pic(g.press && g.press.capsule, t(g.title), u('soon'))}</span>
+      return `<a class="card box" href="#game-${esc(g.key)}"><span class="cap" style="background:${th.bg};color:${th.fg}">${pic(imgs(g).capsule, t(g.title), u('soon'))}</span>
       <span class="in"><span class="badge" style="background:${BADGE[g.status] || BADGE.dev}">${esc(t(g.status_text))}</span><h3>${esc(t(g.title))}</h3><p>${esc(t(g.card_line))}</p>
       <span class="more" style="color:${th.ac}">${u('more')}</span></span></a>`;
     }).join('') + `<div class="soon"><b>${u('soon_t')}</b>${u('soon_d')}</div>`;
@@ -166,10 +172,8 @@
 
   // ---------- 게임 페이지 ----------
   const yt = s => { const m = String(s || '').match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/); return m ? m[1] : ''; };
-  const asset = (src, name, spec, bg = '', ar = '16/9') => src ? `<figure class="asset box"><div class="thumb ${bg}" style="aspect-ratio:${ar}"><img src="${url(src)}" alt="${esc(name)}" loading="lazy"></div>
-    <figcaption><span class="nm"><b>${esc(name)}</b><span>${esc(spec)}</span></span><a class="btn sm" href="${url(src)}" download>${u('download')}</a></figcaption></figure>` : '';
   function renderGame(g) {
-    const th = theme(g), p = g.press || {};
+    const th = theme(g), p = imgs(g);
     const media = (g.media || []).map(m => {
       const id = m.type === 'youtube' ? yt(m.youtube) : '';
       const label = t(m.label);
@@ -185,22 +189,17 @@
     $('gameView').innerHTML = `<a class="back" href="#games">${u('back')}</a>
     <div class="banner" style="background-color:${th.bg};color:${th.fg}">${pic(p.banner, t(g.title), u('soon'))}</div>
     <div class="gtop"><div class="t"><span class="badge" style="background:${BADGE[g.status] || BADGE.dev}">${esc(t(g.status_text))}</span><h1>${esc(t(g.title))}</h1><span class="sub">${esc(t(g.subtitle))}</span></div>
-    <div class="row">${g.funding ? `<a class="btn solid" style="background:#C42456" href="${url(g.funding)}">${u('funding')}</a>` : ''}<button class="btn solid" style="background:${th.ac}" data-store="${esc(g.key)}" data-mode="${action}">${u(action)} ▾</button><a class="btn" href="#press-${esc(g.key)}">${u('press')} ↓</a></div></div>
+    <div class="row">${g.funding ? `<a class="btn solid" style="background:#C42456" href="${url(g.funding)}">${u('funding')}</a>` : ''}<button class="btn solid" style="background:${th.ac}" data-store="${esc(g.key)}" data-mode="${action}">${u(action)} ▾</button></div></div>
     <section class="sec"><div class="two"><div class="media">${media.length ? `<div class="mstage"><div class="mtrack" id="mTrack" tabindex="0" aria-label="${u('media')}">${media.map((m, i) => `<div class="mitem ${m.pv ? 'pv' : ''}" style="${m.pv ? '' : `background:${th.bg};color:${th.fg}`}" role="group" aria-label="${i + 1} / ${media.length}">${m.body}</div>`).join('')}</div>
       <button class="nav" id="mPrev" style="left:10px" aria-label="${u('prev')}">‹</button><button class="nav" id="mNext" style="right:10px" aria-label="${u('next')}">›</button></div>
       <div class="thumbs" id="mThumbs">${media.map((m, i) => `<button data-m="${i}" class="${m.pv ? 'pv' : ''}" style="${m.pv ? '' : `background:${th.bg};color:${th.fg}`}" aria-label="${esc(m.label)}">${m.thumb || (m.pv ? '▶ ' : '') + esc(m.label)}</button>`).join('')}</div>` : ''}</div>
     <div class="about"><p class="pre">${esc(t(g.summary))}</p><ul>${tl(g.features).map(f => `<li>${esc(f)}</li>`).join('')}</ul></div></div>
-    ${(g.story || []).length ? `<div class="story">${ph('gr', ICON.star, u('intro'))}${g.story.map(b => `<div class="sblock">${b.image ? `<img src="${url(b.image)}" alt="${esc(t(b.title))}" loading="lazy">` : ''}${t(b.title) ? `<h4>${esc(t(b.title))}</h4>` : ''}${t(b.text) ? `<p class="pre">${esc(t(b.text))}</p>` : ''}</div>`).join('')}</div>` : ''}</section>
-    <section class="sec" id="press-${esc(g.key)}" data-press><div class="presshead">${ph('li', ICON.box, u('press'))}${p.zip_all ? `<a class="btn solid" style="background:#2A2540" href="${url(p.zip_all)}" download>${u('zip')}</a>` : ''}</div>
-    <div class="pk2"><div class="pki"><h3 class="sh">${u('facts')}</h3><dl class="box fact">${(g.facts || []).map(f => `<div><dt>${esc(t(f.label))}</dt><dd>${esc(t(f.value))}</dd></div>`).join('')}
-      <div><dt>${u('stores')}</dt><dd>${g.steam ? `<a href="${url(g.steam)}">Steam ↗</a>` : ''}${g.stove ? ` · <a href="${url(g.stove)}">STOVE ↗</a>` : ''}</dd></div>
-      <div><dt>${u('contact')}</dt><dd>${esc(S.email || '')}</dd></div></dl></div>
-    <div class="pki"><h3 class="sh">${u('short')}</h3><div class="box quote"><p class="pre">${esc(t(g.press_short))}</p><button class="btn" id="copyShort" style="justify-self:start">${u('copy')}</button></div></div></div>
-    ${p.logo ? `<div class="pki"><h3 class="sh">${u('logo')}</h3><div class="assets">${asset(p.logo, u('logo_light'), 'PNG', 'checker', '3/1')}${asset(p.logo_dark || p.logo, u('logo_dark'), 'PNG', 'darkbg', '3/1')}</div></div>` : ''}
-    ${p.keyart || p.capsule || p.banner ? `<div class="pki"><h3 class="sh">${u('keyart')}</h3><div class="assets">${asset(p.keyart, u('keyart'), '1920 × 1080')}${asset(p.capsule, u('capsule'), '616 × 353', '', '616/353')}${asset(p.banner, u('banner'), '3840 × 1240', '', '31/10')}</div></div>` : ''}
-    ${(p.screenshots || []).length ? `<div class="pki"><h3 class="sh">${u('shots')}</h3>${p.zip_screenshots ? `<a class="btn" href="${url(p.zip_screenshots)}" download style="justify-self:start">${u('shots_zip')}</a>` : ''}<div class="assets">${p.screenshots.map((s, i) => asset(s, u('shot') + ' ' + (i + 1), '1920 × 1080')).join('')}</div></div>` : ''}
+    ${(g.story || []).length ? `<div class="story">${ph('gr', ICON.star, u('intro'))}${g.story.map(b => `<div class="sblock">${b.image ? `<img src="${url(b.image)}" alt="${esc(t(b.title))}" loading="lazy">` : ''}${t(b.title) ? `<h4>${esc(t(b.title))}</h4>` : ''}${t(b.text) ? `<p class="pre">${esc(t(b.text))}</p>` : ''}</div>`).join('')}</div>` : ''}
+    ${g.steam || g.stove || g.funding ? `<div class="box storebar"><b>${u(action)}</b><div class="row">${g.funding ? `<a class="btn solid" style="background:#C42456" href="${url(g.funding)}">${u('funding')} ↗</a>` : ''}${g.steam ? `<a class="btn solid" style="background:${th.ac}" href="${url(g.steam)}">Steam ↗</a>` : ''}${g.stove ? `<a class="btn solid" style="background:${th.ac}" href="${url(g.stove)}">STOVE (스토브) ↗</a>` : ''}</div></div>` : ''}</section>
+    <section class="sec contact">${ph('li', ICON.box, u('press_t'))}
+    <div class="box presscta"><p class="pre">${esc((S.press_note || {})[lang] || u('press_note'))}</p>
+    ${S.email ? `<div class="row"><a class="btn solid" style="background:#2A2540" href="mailto:${esc(S.email)}">${u('mail')}</a><span class="mail">${esc(S.email)}</span></div>` : ''}</div>
     </section>`;
-    $('copyShort').onclick = async e => { try { await navigator.clipboard.writeText(t(g.press_short)); e.target.textContent = u('copied'); } catch (err) { e.target.textContent = u('copy_fail'); } };
     const mt = $('mTrack'), th2 = $('mThumbs'); if (!mt) return;
     let mi = 0;
     const mmark = () => [...th2.children].forEach((b, i) => b.setAttribute('aria-current', i === mi));
@@ -212,11 +211,7 @@
     mmark();
   }
 
-  // ---------- 프레스킷 모음 · LOG 상세 ----------
-  function renderPressList() {
-    $('pageView').innerHTML = `<a class="back" href="#">${u('back')}</a>${ph('li', ICON.box, u('press'), 'h1')}<p>${u('press_hint')}</p>
-    <div class="grid">${GAMES.filter(g => g.show !== false).map(g => { const th = theme(g); return `<a class="card box" href="#press-${esc(g.key)}"><span class="cap" style="background:${th.bg};color:${th.fg}">${pic(g.press && g.press.capsule, t(g.title), u('soon'))}</span><span class="in"><h3>${esc(t(g.title))}</h3><span class="more" style="color:${th.ac}">${u('press')} →</span></span></a>`; }).join('')}</div>`;
-  }
+  // ---------- LOG 상세 ----------
   function renderLog(l) {
     $('pageView').innerHTML = `<a class="back" href="#log">${u('back')}</a>
     <article class="box logd"><time>${esc(String(l.date || '').replaceAll('-', '.'))}</time><h1>${esc(t(l.title))}</h1>
@@ -228,14 +223,13 @@
   function route() {
     const h = decodeURIComponent(location.hash.slice(1));
     let m;
-    if ((m = h.match(/^(game|press)-(.+)$/)) && game(m[2])) {
+    if ((m = h.match(/^(game)-(.+)$/)) && game(m[2])) {
       const g = game(m[2]);
       renderGame(g); show('gameView'); document.title = t(g.title) + ' · Digital Cakeshop';
-      if (m[1] === 'press') requestAnimationFrame(() => document.querySelector('[data-press]').scrollIntoView()); else window.scrollTo(0, 0);
+      window.scrollTo(0, 0);
       return;
     }
     if ((m = h.match(/^log-(\d+)$/)) && LOGS[+m[1]]) { renderLog(LOGS[+m[1]]); show('pageView'); document.title = t(LOGS[+m[1]].title) + ' · Digital Cakeshop'; window.scrollTo(0, 0); return; }
-    if (h === 'presskit') { renderPressList(); show('pageView'); document.title = u('press') + ' · Digital Cakeshop'; window.scrollTo(0, 0); return; }
     show('home'); document.title = '디지털케이크샵 · Digital Cakeshop';
     const el = h && document.getElementById(h);
     if (el) el.scrollIntoView(); else window.scrollTo(0, 0);
@@ -269,6 +263,12 @@
   document.addEventListener('click', e => { if (!e.target.closest('.lang')) { lm.hidden = true; lb.setAttribute('aria-expanded', false); } });
 
   function renderAll() { renderChrome(); renderHome(); }
+
+  // ---------- 맨 위로 버튼 ----------
+  const topBtn = $('toTop');
+  const onScroll = () => { topBtn.classList.toggle('on', window.scrollY > 500); };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  topBtn.onclick = () => window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 
   // ---------- 시작 ----------
   const load = p => fetch(p, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(p); return r.json(); });
