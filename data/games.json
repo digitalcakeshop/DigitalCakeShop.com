@@ -208,40 +208,52 @@
           }
         },
         {
-          "type": "youtube",
-          "youtube": "",
-          "video": "",
-          "image": "",
-          "label": {
-            "ko": "PV 2"
-          }
-        },
-        {
           "type": "image",
           "youtube": "",
           "video": "",
-          "image": "uploads/heart-shot1.jpg",
           "label": {
             "ko": "스크린샷 1"
-          }
+          },
+          "image": "uploads/스크린샷1.png"
         },
         {
           "type": "image",
           "youtube": "",
           "video": "",
-          "image": "uploads/heart-shot2.jpg",
           "label": {
             "ko": "스크린샷 2"
-          }
+          },
+          "image": "uploads/스크린샷 2026-12-07 015951.png"
         },
         {
           "type": "image",
           "youtube": "",
           "video": "",
-          "image": "uploads/heart-shot3.jpg",
           "label": {
             "ko": "스크린샷 3"
-          }
+          },
+          "image": "uploads/스크린샷3.png"
+        },
+        {
+          "label": {
+            "ko": "스크린샷 4"
+          },
+          "type": "image",
+          "image": "uploads/스크린샷2.png"
+        },
+        {
+          "label": {
+            "ko": "스크린샷 5"
+          },
+          "type": "image",
+          "image": "uploads/스크린샷 2026-12-07 020009.png"
+        },
+        {
+          "label": {
+            "ko": "스크린샷 6"
+          },
+          "type": "image",
+          "image": "uploads/스크린샷4.png"
         }
       ],
       "story": [
