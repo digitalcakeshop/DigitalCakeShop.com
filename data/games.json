@@ -43,60 +43,63 @@
           }
         },
         {
-          "type": "youtube",
-          "youtube": "",
-          "video": "",
-          "image": "",
-          "label": {
-            "ko": "PV 2"
-          }
-        },
-        {
           "type": "image",
           "youtube": "",
           "video": "",
-          "image": "uploads/nolove-shot1.jpg",
           "label": {
             "ko": "스크린샷 1"
-          }
+          },
+          "image": "uploads/절대사랑금지구역_스크린샷_02_호감도위험.png"
         },
         {
           "type": "image",
           "youtube": "",
           "video": "",
-          "image": "uploads/nolove-shot2.jpg",
           "label": {
             "ko": "스크린샷 2"
-          }
+          },
+          "image": "uploads/절대사랑금지구역_스크린샷_04_숨겨진선택지_유별.png"
         },
         {
           "type": "image",
           "youtube": "",
           "video": "",
-          "image": "uploads/nolove-shot3.jpg",
           "label": {
             "ko": "스크린샷 3"
-          }
+          },
+          "image": "uploads/절대사랑금지구역_스크린샷_05_대화_주사랑.png"
+        },
+        {
+          "label": {
+            "ko": "스크린샷 4"
+          },
+          "image": "uploads/절대사랑금지구역_스크린샷_06_학교지도.png"
+        },
+        {
+          "label": {
+            "ko": "스크린샷 5"
+          },
+          "image": "uploads/절대사랑금지구역_스크린샷_09_CG_주사랑.png"
         }
       ],
       "story": [
         {
-          "image": "uploads/nolove-shot1.jpg",
           "title": {
-            "ko": "사랑하면, 폭발한다?!"
+            "ko": ""
           },
           "text": {
-            "ko": "어느 날 나타난 ‘폭발성 연애 세포’. 서로 사랑하는 두 사람이 가까워지는 순간, 펑! 이제 연애는 위험한 일이자 범죄가 되었다."
-          }
+            "ko": ""
+          },
+          "image": "uploads/01 도입부.png"
         },
         {
-          "image": "uploads/nolove-shot2.jpg",
           "title": {
-            "ko": "연애 금지 구역, 한사랑고등학교"
+            "ko": ""
           },
           "text": {
-            "ko": "사태가 처음 시작된 한사랑고등학교는 연애 금지 구역으로 봉쇄된다. 조용히 학교를 다니고 싶었던 주인공의 일상도 함께 무너진다."
-          }
+            "ko": ""
+          },
+          "image": "uploads/03 게임 특징 · 위.png"
         },
         {
           "image": "uploads/nolove-shot3.jpg",
