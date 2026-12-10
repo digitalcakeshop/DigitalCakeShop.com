@@ -247,8 +247,13 @@ content:
             list: true
             fields:
               - name: image
-                label: 이미지 (가로 1920px 권장, GIF 가능)
+                label: 이미지 (가로 1920px 권장)
+                description: 움직이는 이미지는 GIF보다 아래 '움직이는 영상(MP4)'을 쓰면 점(노이즈) 없이 깨끗하게 나와요.
                 type: image
+              - name: video
+                label: 움직이는 영상 (MP4, GIF 대신)
+                description: 소리 없이 자동 반복 재생돼요. 넣으면 위 이미지 대신 이게 보여요.
+                type: file
               - name: title
                 label: 제목
                 type: string
