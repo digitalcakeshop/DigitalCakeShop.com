@@ -169,6 +169,10 @@
         ],
         "zip_all": "",
         "zip_screenshots": ""
+      },
+      "images": {
+        "capsule": "uploads/절대사랑금지구역_main_capsule_1232x706.png",
+        "banner": "uploads/절대사랑금지구역_library_hero_3840x1240.png"
       }
     },
     {
