@@ -12,6 +12,74 @@
         "ko": "디지털케이크샵의 데뷔작 「심장에 해로워」가 Steam에 정식 출시되었습니다."
       },
       "url": "https://store.steampowered.com/app/3996610/"
+    },
+    {
+      "show": true,
+      "date": "2026-06-13",
+      "title": {
+        "ko": "브이이벤트마켓 5.0 참가"
+      },
+      "body": {
+        "ko": "2026 브이이벤트 마켓에 참가해 심장에 해로워 전시 및 신작 <절대사랑금지구역>의 데모 및 컨셉 최초 공개"
+      },
+      "category": "event"
+    },
+    {
+      "show": true,
+      "date": "2026-10-10",
+      "title": {
+        "ko": "일러스타 페스 14 참가"
+      },
+      "body": {
+        "ko": "「절대사랑금지구역」과 함께 일러스타 페스 14에 참여했습니다."
+      },
+      "category": "event"
+    },
+    {
+      "show": true,
+      "date": "2026-12-11",
+      "title": {
+        "ko": "텀블벅 펀딩 페이지 오픈 !"
+      },
+      "body": {
+        "ko": "12월 18일 펀딩 시작 전에 알림 신청을 해두면 가장 먼저 소식을 받을 수 있어요 !"
+      },
+      "category": "notice",
+      "url": "https://tumblbug.com/area_nolove"
+    },
+    {
+      "show": true,
+      "date": "2026-12-11",
+      "title": {
+        "ko": "STOVE 인디부스트랩 데모 공개 !"
+      },
+      "body": {
+        "ko": "새로워진 연출과 업그레이드 된 비주얼로 공통루트를 즐겨보세요 !"
+      },
+      "category": "notice"
+    },
+    {
+      "show": true,
+      "date": "2026-12-18",
+      "title": {
+        "ko": "「절대사랑금지구역」 텀블벅 펀딩 시작"
+      },
+      "body": {
+        "ko": "드디어 텀블벅 펀딩이 시작됐습니다 ! 많은 관심과 후원 부탁드립니다 !!"
+      },
+      "category": "notice",
+      "url": "https://tumblbug.com/area_nolove"
+    },
+    {
+      "show": true,
+      "date": "2026-12-18",
+      "title": {
+        "ko": "비버롹스 2026 참가 (12/18~20)"
+      },
+      "body": {
+        "ko": "12월 18일부터 20일까지 비버롹스 2026에서 「절대사랑금지구역」 데모를 직접 플레이해보세요 !!"
+      },
+      "category": "event"
     }
   ]
 }
