@@ -11,15 +11,15 @@
       },
       "status": "dev",
       "status_text": {
-        "ko": "개발중"
+        "ko": "2027년 4월 STOVE 선출시"
       },
       "color": "blue",
       "card_line": {
-        "ko": "사랑하면 폭발하는 학교의 로맨틱 코미디"
+        "ko": "호감도가 너무 높으면 폭발하는 로맨틱 코미디"
       },
       "steam": "https://store.steampowered.com/app/5239410/",
-      "stove": "",
-      "funding": "",
+      "stove": "https://store.onstove.com/ko/games/106231",
+      "funding": "https://tumblbug.com/area_nolove",
       "summary": {
         "ko": "서로 사랑하는 두 사람이 가까워지면 폭발하는 ‘폭발성 연애 세포’가 나타난 한국. 사태가 시작된 한사랑고등학교는 연애 금지 구역으로 봉쇄된다.\n\n조용한 학교생활만 바라던 주인공은 세 명의 히로인과 얽히게 되고, 호감도가 너무 낮아도, 너무 높아도 위험한 아슬아슬한 학교생활이 시작된다."
       },
