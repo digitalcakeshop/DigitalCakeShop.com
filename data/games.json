@@ -485,6 +485,10 @@
         ],
         "zip_all": "",
         "zip_screenshots": ""
+      },
+      "images": {
+        "capsule": "uploads/capsule_616x353_2x.jpg",
+        "banner": "uploads/library_hero_2x.jpg"
       }
     }
   ]
