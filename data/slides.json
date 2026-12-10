@@ -2,25 +2,25 @@
   "items": [
     {
       "show": true,
-      "start": "",
+      "start": "2026-12-11",
       "end": "",
       "badge": "funding",
       "badge_text": {
-        "ko": "펀딩 진행중 · 기간 추후 공개"
+        "ko": "펀딩 진행중 · 12월 11일부터 페이지 공개 !"
       },
       "title": {
-        "ko": "절대사랑금지구역\n펀딩 개시!"
+        "ko": "절대사랑금지구역\n텀블벅 펀딩 오픈!"
       },
       "text": {
-        "ko": "서로 사랑하면 폭발하는 세상. 봉쇄된 한사랑고에서, 연애를 포기한 소년과 세 명의 히로인이 얽힌다."
+        "ko": "사랑하면 폭발하는 학교에서 펼쳐지는 로맨틱 코미디. 지금 알림 신청하고 가장 먼저 만나보세요."
       },
-      "image": "",
+      "image": "uploads/절대사랑금지구역_키비주얼_로고없음.png",
       "game": "",
       "button_label": {
         "ko": "펀딩 페이지로 →"
       },
       "button_action": "link",
-      "button_url": "",
+      "button_url": "https://tumblbug.com/area_nolove",
       "show_game_link": false
     },
     {
@@ -29,7 +29,7 @@
       "end": "",
       "badge": "dev",
       "badge_text": {
-        "ko": "개발중 · 2027년 2분기 출시 예정"
+        "ko": "개발중 · 2027년 4월 STOVE · 6월 Steam 출시"
       },
       "title": {
         "ko": "절대사랑금지구역"
@@ -37,14 +37,14 @@
       "text": {
         "ko": "서로 사랑하면 폭발하는 세상. 봉쇄된 한사랑고에서, 연애를 포기한 소년과 세 명의 히로인이 얽힌다."
       },
-      "image": "uploads/nolove-keyart.jpg",
       "game": "area-no-love",
       "button_label": {
         "ko": "위시리스트 / 찜하기"
       },
       "button_action": "wishlist",
       "button_url": "",
-      "show_game_link": true
+      "show_game_link": true,
+      "image": "uploads/절대사랑금지구역_키비주얼_로고없음.png"
     },
     {
       "show": true,
@@ -60,14 +60,14 @@
       "text": {
         "ko": "귀여운 걸 보면 기절하는 희귀병. 졸업까지 3일, 이사 가는 단짝에게 고백할 수 있을까?"
       },
-      "image": "uploads/heart-keyart.jpg",
       "game": "heartache-you",
       "button_label": {
         "ko": "구매하기"
       },
       "button_action": "buy",
       "button_url": "",
-      "show_game_link": true
+      "show_game_link": true,
+      "image": "uploads/전작_심장에해로워.png"
     }
   ]
 }
